@@ -1,16 +1,30 @@
-# React + Vite
+📦 Inventory Tracking System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An industry-ready Inventory Tracking System built using React.js, Redux Toolkit, and Firebase Realtime Database.
 
-Currently, two official plugins are available:
+This application allows users to manage product inventory with real-time synchronization and full CRUD functionality.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 Features
+➕ Add Product (name, category, price, stock)
+📋 View Products in table format
+✏️ Update Product (extendable)
+❌ Delete Product
+⚠️ Low Stock Highlight (stock < 5)
+🔄 Real-time data sync using Firebase
+🎯 Clean and user-friendly UI
+📚 Use Case
 
-## React Compiler
+This system can be used by:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Retail stores
+Warehouses
+Small businesses
 
-## Expanding the ESLint configuration
+To track inventory, manage stock, and ensure real-time updates across multiple users.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#SCREENSHOTS
+<img width="1918" height="898" alt="s1" src="https://github.com/user-attachments/assets/726490ce-fa38-4634-8b77-8ba079c858b9" />
+<img width="1914" height="895" alt="s2" src="https://github.com/user-attachments/assets/1ce588e0-e2da-48cb-8701-5dd577082d35" />
+<img width="1903" height="882" alt="s3" src="https://github.com/user-attachments/assets/756b984a-07c6-4bf0-bfee-2e7fd66c7aac" />
+
+
